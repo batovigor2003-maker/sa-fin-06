@@ -16,3 +16,8 @@
 - [Устройство, доступ и запуск](docs/design.md)
 - [Приемка прототипа](docs/acceptance.md)
 - [Предыдущие этапы ОМ1 и ОМ2](materials/FIN-06_OM1_OM2.docx) · [Исходники схем ОМ2](materials/FIN-06_OM2_sources.zip)
+
+## ОМ4
+
+- [Результаты приемки и три решения](docs/acceptance-review.md)
+- [Бриф для нового продакта](docs/brief.md)
